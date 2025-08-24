@@ -1,2 +1,2 @@
 # AIlearning
-A Record of computer vision learning process
+A Record of AI learning process
